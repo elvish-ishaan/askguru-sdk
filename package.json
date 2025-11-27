@@ -10,7 +10,8 @@
   "types": "dist/index.d.ts",
   "scripts": {
     "build": "rollup -c --bundleConfigAsCjs",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "postinstall": "cp pre-push.sh .git/hooks/pre-push"
   },
   "devDependencies": {
     "@rollup/plugin-commonjs": "^28.0.6",

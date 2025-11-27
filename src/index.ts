@@ -1,3 +1,3 @@
 import ChatWidget from "./components/ChatWedget";
 
-export default ChatWidget
+ export default ChatWidget
